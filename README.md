@@ -11,6 +11,7 @@
 - [总体架构](docs/architecture.md)
 - [设备感知的噪声输入](docs/device-aware-decoding.md)
 - [解码算法](docs/decoding-algorithm.md)
+- [结构化输入解码研究](docs/structured-decoding.md)
 - [品牌方向](docs/brand.md)
 - [独鲸品牌素材：动画、图标和页面元素](docs/brand/README.md)
 - [路线图](docs/roadmap.md)
