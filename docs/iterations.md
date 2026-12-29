@@ -35,7 +35,8 @@
 | iter-03 | 2026-11-27 | benchmark 第三版；第一版校验器和修复回路 | [benchmark-iteration-003.md](benchmark-iteration-003.md)，到“第一版校验器和修复回路”一节 | 完成 |
 | iter-04 | 2026-11-27 | 在 3000 条上修 harness 的缺陷，用验证集确认，默认解码器换成 `hint` | 同上，“第二轮”一节 | 完成；Web 实验台待处理 |
 | iter-05 | 2026-11-27 | 拼音转汉字的能力测评（round trip） | [iter-05-pinyin-conversion.md](iter-05-pinyin-conversion.md) | 测评完成；把配置搬进正式流程、带噪输入上的约束解码留给后面 |
-| iter-06 | 2026-12-30 | Structure V2 第一阶段、开放词汇与整句反馈 | [iter-06-first-stage-design.md](iter-06-first-stage-design.md) | 进行中，按设计轮次提交 |
+| iter-06 | 2026-12-30 | 第一阶段实验、固定后端与独立评分 | [iter-06-first-stage-design.md](iter-06-first-stage-design.md) | 历史实验对照，模型生成依赖的重设计转入 iter-07 |
+| iter-07 | 2026-12-30 | 算法控制、模型内部信息驱动的 V2 重设计 | [iter-07-model-internal-decoding.md](iter-07-model-internal-decoding.md) | 第 1 轮职责与接口设计完成，原型待实现 |
 
 ## 各迭代的结论
 

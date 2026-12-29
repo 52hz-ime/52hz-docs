@@ -12,7 +12,7 @@
 - [设备感知的噪声输入](docs/device-aware-decoding.md)
 - [解码算法](docs/decoding-algorithm.md)
 - [结构化输入解码研究](docs/structured-decoding.md)
-- [Structure V2 两阶段拼音输入解码](docs/structured-decoding-v2.md)
+- [Structure V2 算法控制的两阶段输入解码](docs/structured-decoding-v2.md)
 - [品牌方向](docs/brand.md)
 - [独鲸品牌素材：动画、图标和页面元素](docs/brand/README.md)
 - [路线图](docs/roadmap.md)
@@ -23,6 +23,7 @@
 - [IME benchmark iteration-003（2026-11-27）](docs/benchmark-iteration-003.md)：iter-03 和 iter-04 的记录
 - [拼音转汉字的能力测评 iter-05（2026-11-27）](docs/iter-05-pinyin-conversion.md)
 - [第一阶段设计与整句反馈 iter-06（2026-12-30）](docs/iter-06-first-stage-design.md)
+- [模型内部信息驱动的 V2 重设计 iter-07（2026-12-30）](docs/iter-07-model-internal-decoding.md)
 
 ## 文档原则
 
