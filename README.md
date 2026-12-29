@@ -12,6 +12,7 @@
 - [设备感知的噪声输入](docs/device-aware-decoding.md)
 - [解码算法](docs/decoding-algorithm.md)
 - [结构化输入解码研究](docs/structured-decoding.md)
+- [Structure V2 两阶段拼音输入解码](docs/structured-decoding-v2.md)
 - [品牌方向](docs/brand.md)
 - [独鲸品牌素材：动画、图标和页面元素](docs/brand/README.md)
 - [路线图](docs/roadmap.md)
