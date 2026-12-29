@@ -22,6 +22,7 @@
 - [迭代记录](docs/iterations.md)：编号约定、每个迭代的题目和结论
 - [IME benchmark iteration-003（2026-11-27）](docs/benchmark-iteration-003.md)：iter-03 和 iter-04 的记录
 - [拼音转汉字的能力测评 iter-05（2026-11-27）](docs/iter-05-pinyin-conversion.md)
+- [第一阶段设计与整句反馈 iter-06（2026-12-30）](docs/iter-06-first-stage-design.md)
 
 ## 文档原则
 
