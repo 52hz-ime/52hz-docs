@@ -13,6 +13,7 @@
 - [解码算法](docs/decoding-algorithm.md)
 - [结构化输入解码研究](docs/structured-decoding.md)
 - [Structure V2 算法控制的两阶段输入解码](docs/structured-decoding-v2.md)
+- [Structure V3 可学习的按键纠错模型与联合搜索](docs/structured-decoding-v3.md)
 - [品牌方向](docs/brand.md)
 - [独鲸品牌素材：动画、图标和页面元素](docs/brand/README.md)
 - [路线图](docs/roadmap.md)
