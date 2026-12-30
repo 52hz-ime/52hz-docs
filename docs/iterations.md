@@ -42,6 +42,7 @@
 | iter-10 | 2026-12-30 | 输入图增量代价、扩展缓存与多 ID 取分 | [iter-10-v2-performance-optimization.md](iter-10-v2-performance-optimization.md) | 已跑 63 条质量逐条一致，可比解码中位 18.07→5.75 秒，主集 20/20、补充 4/4 |
 | iter-11 | 2026-12-30 | 十九条无完整候选的原因分析 | [iter-11-v2-empty-candidates.md](iter-11-v2-empty-candidates.md) | 完成逐请求观测与预算对照，定位调度、对齐保留、补召回和结束收集缺口 |
 | iter-12 | 2026-12-30 | 结束收集、低错保留、召回与前瞻额度修复 | [iter-12-v2-search-fixes.md](iter-12-v2-search-fixes.md) | 63 条首选 25→37、目标可达 28→46、空结果 19→4，原主集与开放集通过 |
+| iter-13 | 2026-12-30 | Structure V3 统计按键模型、读音提案与联合搜索 | [iter-13-v3-input-model.md](iter-13-v3-input-model.md) | 63 条开发回归首选读音可达 46→59、干净误改 8→0、空结果 4→1，耗时中位增加 32.8% |
 
 ## 各迭代的结论
 
