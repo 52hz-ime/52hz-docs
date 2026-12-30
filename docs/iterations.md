@@ -41,6 +41,7 @@
 | iter-09 | 2026-12-30 | Structure V2 耗时剖析 | [iter-09-v2-performance.md](iter-09-v2-performance.md) | 千条暂停在 63/1000，重复前向与输入图本地计算为主要热点 |
 | iter-10 | 2026-12-30 | 输入图增量代价、扩展缓存与多 ID 取分 | [iter-10-v2-performance-optimization.md](iter-10-v2-performance-optimization.md) | 已跑 63 条质量逐条一致，可比解码中位 18.07→5.75 秒，主集 20/20、补充 4/4 |
 | iter-11 | 2026-12-30 | 十九条无完整候选的原因分析 | [iter-11-v2-empty-candidates.md](iter-11-v2-empty-candidates.md) | 完成逐请求观测与预算对照，定位调度、对齐保留、补召回和结束收集缺口 |
+| iter-12 | 2026-12-30 | 结束收集、低错保留、召回与前瞻额度修复 | [iter-12-v2-search-fixes.md](iter-12-v2-search-fixes.md) | 63 条首选 25→37、目标可达 28→46、空结果 19→4，原主集与开放集通过 |
 
 ## 各迭代的结论
 
