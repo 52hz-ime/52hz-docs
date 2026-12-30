@@ -38,6 +38,7 @@
 | iter-06 | 2026-12-30 | 第一阶段实验、固定后端与独立评分 | [iter-06-first-stage-design.md](iter-06-first-stage-design.md) | 历史实验对照，模型生成依赖的重设计转入 iter-07 |
 | iter-07 | 2026-12-30 | 算法控制、模型内部信息驱动的 V2 重设计 | [iter-07-model-internal-decoding.md](iter-07-model-internal-decoding.md) | 第 7 轮阶段一原型，主开发集 20/20、补充集 4/4，主集解码中位 18.8 秒 |
 | iter-08 | 2026-12-30 | Structure V2 千条测试集 | [iter-08-v2-test-set.md](iter-08-v2-test-set.md) | 已生成 1000 个不同原句与配套词表，输入图覆盖 1000/1000，全文解码待测 |
+| iter-09 | 2026-12-30 | Structure V2 耗时剖析 | [iter-09-v2-performance.md](iter-09-v2-performance.md) | 千条暂停在 63/1000，重复前向与输入图本地计算为主要热点 |
 
 ## 各迭代的结论
 
