@@ -39,6 +39,7 @@
 | iter-07 | 2026-12-30 | 算法控制、模型内部信息驱动的 V2 重设计 | [iter-07-model-internal-decoding.md](iter-07-model-internal-decoding.md) | 第 7 轮阶段一原型，主开发集 20/20、补充集 4/4，主集解码中位 18.8 秒 |
 | iter-08 | 2026-12-30 | Structure V2 千条测试集 | [iter-08-v2-test-set.md](iter-08-v2-test-set.md) | 已生成 1000 个不同原句与配套词表，输入图覆盖 1000/1000，全文解码待测 |
 | iter-09 | 2026-12-30 | Structure V2 耗时剖析 | [iter-09-v2-performance.md](iter-09-v2-performance.md) | 千条暂停在 63/1000，重复前向与输入图本地计算为主要热点 |
+| iter-10 | 2026-12-30 | 输入图增量代价、扩展缓存与多 ID 取分 | [iter-10-v2-performance-optimization.md](iter-10-v2-performance-optimization.md) | 已跑 63 条质量逐条一致，可比解码中位 18.07→5.75 秒，主集 20/20、补充 4/4 |
 
 ## 各迭代的结论
 
